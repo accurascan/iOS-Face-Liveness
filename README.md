@@ -77,6 +77,8 @@ liveness.setFeedBackFaceSteadymessage("Keep Your Head Straight")
 liveness.setFeedBackLowLightMessage("Low light detected")
 liveness.setFeedBackBlurFaceMessage("Blur detected over face")
 liveness.setFeedBackGlareFaceMessage("Glare detected")
+liveness.enableFaceMovement(true)
+liveness.enableOralVerification(true)
 
 // 0 for clean face and 100 for Blurry face
 liveness.setBlurPercentage(80) // set blure percentage -1 to remove this filter
