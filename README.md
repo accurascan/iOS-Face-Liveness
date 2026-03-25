@@ -10,7 +10,7 @@ Below steps to setup Accura SDK's in your project.
 2. Add below pod in podfile
 ```
     # install the AccuraLiveness_FM pod for AccuraLiveness And AccuraFacematch both.</br>
-    pod 'AccuraLiveness_FM', '4.2.6'
+    pod 'AccuraLiveness_FM', '4.4.1'
 ```
   Note:-If you want to use Framework instead of pods, you can use the below git link, You can clone the project and take the respective .framework file
 
@@ -38,7 +38,7 @@ Note :- after pod install, make sure to check the pod size as mentioned below </
  Note:- Comment the previous pods and use the below pods to run the app in simulator. </br>
 ```
     # install the AccuraLiveness_FM pod for AccuraLiveness And AccuraFacematch both.</br>
-    pod 'AccuraLiveness_FM_Sim', '4.2.4'
+    pod 'AccuraLiveness_FM_Sim', '4.3.9'
 ```
   Note:-If you want to use Framework instead of pods, you can use the below git link. You can clone the project and take the respective .framework file
 
@@ -84,15 +84,49 @@ liveness.setBlurPercentage(80) // set blure percentage -1 to remove this filter
 // Set min and max percentage for glare
 liveness.setGlarePercentage(6, 99) //set glaremin -1 and glaremax -1 to remove this filter
 
-// if you want to enable SSL certificate pinning for Liveness API set it true. 
-// if 'evaluateServerTrustWIthSSLPinning()' is true must have to add SSL Certificate of Your liveness API Server in Your Proeject's Root directory
-liveness.evaluateServerTrustWIthSSLPinning(true)
+// Hide default alert popup
+liveness.hideAlert(true)
+
+// Set oval border color (hex format)
+liveness.setBorderColor("#2986cc")
+
+// Show/Hide shadow on feedback text
+liveness.setFeedbackShadowVisible(false)
+
+// Set custom back/close icon image (must be added in project bundle)
+liveness.setBackLogoImage("close.png")
+
+// Set back button position (true = left, false = right)
+liveness.setBackLogoOnLeftSide(true)
+
+// Default instruction text
+liveness.setDefaultText("Take a Selfie")
+
+// Default text size
+liveness.setDefaultTextSize(Float(32.0))
+
+// Custom font for default text
+liveness.setDefaultTextCustomFont("BitcountPropDouble-Medium.ttf")
+
+// Custom font for feedback text
+liveness.setFeedbackTextCustomFont("BitcountPropDouble-Medium.ttf")
+```
+
+##### Note: Add fonts to `Info.plist` (Required)
+
+You must register your fonts in `Info.plist`:
+
+```xml
+<key>UIAppFonts</key>
+<array>
+    <string>BitcountPropDouble-Medium.ttf</string>
+</array>
 ```
 
 Step 2: Handle Accura liveness Result
 ```
 // it calls when get liveness result
-func livenessData(_ stLivenessValue: String, livenessImage: UIImage, status: Bool){
+func livenessData(_ stLivenessValue: String, livenessImage: UIImage, status: Bool, imageInjected: Bool){
 }
 
 // it calls when liveness camera view dissappear

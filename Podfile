@@ -6,7 +6,7 @@ target 'AccuraLiveness' do
   use_frameworks!
 
   # Pods for AccuraLiveness
-  pod 'AccuraLiveness_FM', '4.2.5'
+  pod 'AccuraLiveness_FM_Sim', '4.3.9'
 
   post_install do |installer|
   installer.pods_project.targets.each do |target|

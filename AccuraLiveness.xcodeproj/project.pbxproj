@@ -14,6 +14,7 @@
 		18EA79C72AB1B08400B92D2F /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 18EA79C52AB1B08400B92D2F /* Main.storyboard */; };
 		18EA79C92AB1B08600B92D2F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 18EA79C82AB1B08600B92D2F /* Assets.xcassets */; };
 		18EA79CC2AB1B08600B92D2F /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 18EA79CA2AB1B08600B92D2F /* LaunchScreen.storyboard */; };
+		53053EC52F73A9770037F565 /* accuraactiveliveness.license in Resources */ = {isa = PBXBuildFile; fileRef = 53053EC42F73A9770037F565 /* accuraactiveliveness.license */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -27,6 +28,7 @@
 		18EA79CB2AB1B08600B92D2F /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		18EA79CD2AB1B08600B92D2F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		3BFEA3A847130FB68BACF979 /* Pods-AccuraLiveness.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AccuraLiveness.debug.xcconfig"; path = "Target Support Files/Pods-AccuraLiveness/Pods-AccuraLiveness.debug.xcconfig"; sourceTree = "<group>"; };
+		53053EC42F73A9770037F565 /* accuraactiveliveness.license */ = {isa = PBXFileReference; lastKnownFileType = file; path = accuraactiveliveness.license; sourceTree = "<group>"; };
 		54A24EE595920DE09114D8EE /* Pods-AccuraLiveness.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AccuraLiveness.release.xcconfig"; path = "Target Support Files/Pods-AccuraLiveness/Pods-AccuraLiveness.release.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -63,6 +65,7 @@
 		18EA79BE2AB1B08400B92D2F /* AccuraLiveness */ = {
 			isa = PBXGroup;
 			children = (
+				53053EC02F73A8250037F565 /* License */,
 				18EA79BF2AB1B08400B92D2F /* AppDelegate.swift */,
 				18EA79C32AB1B08400B92D2F /* ViewController.swift */,
 				18EA79C52AB1B08400B92D2F /* Main.storyboard */,
@@ -72,6 +75,14 @@
 				18EA79CD2AB1B08600B92D2F /* Info.plist */,
 			);
 			path = AccuraLiveness;
+			sourceTree = "<group>";
+		};
+		53053EC02F73A8250037F565 /* License */ = {
+			isa = PBXGroup;
+			children = (
+				53053EC42F73A9770037F565 /* accuraactiveliveness.license */,
+			);
+			path = License;
 			sourceTree = "<group>";
 		};
 		5FE71F4B4BAE97AF88B92F15 /* Pods */ = {
@@ -155,6 +166,7 @@
 				18EA79C92AB1B08600B92D2F /* Assets.xcassets in Resources */,
 				18DA564A2AB2C03700484D3F /* README.md in Resources */,
 				18EA79C72AB1B08400B92D2F /* Main.storyboard in Resources */,
+				53053EC52F73A9770037F565 /* accuraactiveliveness.license in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -169,9 +181,13 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-AccuraLiveness/Pods-AccuraLiveness-frameworks-${CONFIGURATION}-input-files.xcfilelist",
 			);
+			inputPaths = (
+			);
 			name = "[CP] Embed Pods Frameworks";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-AccuraLiveness/Pods-AccuraLiveness-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -359,18 +375,25 @@
 				DEVELOPMENT_TEAM = RQLGL75S5H;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = AccuraLiveness/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "App needs to access camera to scan your document and provide you with accurate result";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "App needs to photo library to save your document ";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "App needs to access camera to scan your document and provide you with accurate result";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIRequiredDeviceCapabilities = armv7;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
 				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = AccuraScan.AccuraLiveness;
+				PRODUCT_BUNDLE_IDENTIFIER = accurascan.AccuraLiveness;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -389,18 +412,25 @@
 				DEVELOPMENT_TEAM = RQLGL75S5H;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = AccuraLiveness/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "App needs to access camera to scan your document and provide you with accurate result";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "App needs to photo library to save your document ";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "App needs to access camera to scan your document and provide you with accurate result";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIRequiredDeviceCapabilities = armv7;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
 				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = AccuraScan.AccuraLiveness;
+				PRODUCT_BUNDLE_IDENTIFIER = accurascan.AccuraLiveness;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
