@@ -10,7 +10,7 @@ Below steps to setup Accura SDK's in your project.
 2. Add below pod in podfile
 ```
     # install the AccuraLiveness_FM pod for AccuraLiveness And AccuraFacematch both.</br>
-    pod 'AccuraLiveness_FM', '4.2.6'
+    pod 'AccuraLiveness_FM', '4.3.7'
 ```
   Note:-If you want to use Framework instead of pods, you can use the below git link, You can clone the project and take the respective .framework file
 
